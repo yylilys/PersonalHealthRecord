@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+oss2
+requests
+python-dotenv
+langchain
+pydantic
+pydantic-settings

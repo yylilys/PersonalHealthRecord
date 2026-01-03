@@ -1,0 +1,63 @@
+# 环境变量文件
+.env
+
+# Python虚拟环境
+.venv/
+venv/
+env/
+python_env/
+
+# IDE配置
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 编译产物
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.o
+*.obj
+*.dll
+
+# 日志文件
+*.log
+logs/
+
+# 测试文件
+*.test
+*.spec
+
+# 数据库文件
+*.db
+*.sqlite
+*.sqlite3
+
+# 临时文件
+*.tmp
+*.temp
+.cache/
+
+# 前端构建产物
+frontend/dist/
+frontend/.vite/
+frontend/node_modules/
+
+# 后端构建产物
+backend/build/
+backend/dist/
+
+# 向量存储数据
+backend/vector_store/
+
+# Windows系统文件
+Thumbs.db
+
+# 启动脚本
+*.bat
+*.cmd
