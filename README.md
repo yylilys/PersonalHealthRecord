@@ -534,7 +534,6 @@ sequenceDiagram
 
 如有问题或建议，欢迎联系：
 
-- 项目地址：https://github.com/your-repo/health-document-search
 - 邮箱：hello2306@yeah.net
 
 ## 🙏 致谢
